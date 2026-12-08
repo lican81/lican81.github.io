@@ -5,7 +5,7 @@ title: News
 
 - [Dec 2026]
   - Our paper "[Compute-in-physics with a memristor dynamic system for combinatorial optimization](https://doi.org/10.1126/science.aec3435)" was published in *Science*. Congratulations to Mingrui, Keyi, and the team!
-  - *IEEE IEDM 2026* selected our paper on [monolithic 3D integration for diamond NV quantum sensing](https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=26) as a [technical highlight](https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2026-Tipsheet-FINAL.pdf#page=5). Congratulations to Zhiyuan and the team!
+  - *IEEE IEDM 2026* selected our paper on [monolithic 3D integration for diamond NV quantum sensing](https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=26) as a [technical highlight](https://ieee-iedm.org/press/press-kit/). Congratulations to Zhiyuan and the team!
   - Welcome to Chenxu Sheng, who has joined CANLab as a postdoctoral fellow!
 
 - [Sep 2026]
