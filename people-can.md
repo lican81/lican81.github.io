@@ -19,13 +19,14 @@ Before joining HKU in 2020, I worked at Hewlett Packard Labs in Palo Alto, Calif
 - Member, IEEE EDS Meetings and Conferences Committee, 2024 – present
 
 ##### Conferences
-- Executive committee: IEEE EDTM 26
-- Conference chairs: Publication Co-Chair of IEEE EDTM 26; Publication Chair and Track Chair (Memory Technology) of IEEE EDTM 25
-- TPC member: DAC 22-25, ICCAD 23-25, ASP-DAC 23-25, DATE 24/25, IEEE EDTM 21/22, ICTA 20/21/22/25, ...
-- Session chairs: EIPBN 18, IEEE ICTA 21, IUMRS 21, ISMC 21/24, IEEE EDTM 22/25, ASP-DAC 23, ACCESS Technology Symposium 23/24, ...
+- Executive committee: IEEE EDTM 26, IEEE DTDA 26
+- Conference chairs: Publication Co-Chair of IEEE EDTM 26 and IEEE DTDA 26; Publication Chair and Track Chair (Memory Technology) of IEEE EDTM 25
+- TPC member: DAC 22-26, ICCAD 23-26, ASP-DAC 23-25, DATE 24-26, IEEE EDTM 21/22, ICTA 20/21/22/25, ...
+- Session chairs: DAC 26, EIPBN 18, IEEE ICTA 21, IUMRS 21, ISMC 21/24, IEEE EDTM 22/25, ASP-DAC 23, ACCESS Technology Symposium 23/24, ...
 
 ##### Journals
 
+- Editor of IEEE Electron Device Letters, October 2026 – present
 - Guest Editor-in-Chief of IEEE Journal of the Electron Devices Society, 2025
 - Editorial Advisory Board of APL Machine Learning
 - Guest editor of IOP Neuromorphic Computing and Engineering

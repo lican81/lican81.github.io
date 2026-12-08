@@ -11,6 +11,8 @@ Welcome to the **C**ognitive and **A**daptive **N**euromorphic computing **Lab**
 
 ### Recent Research Highlights
 
+- [Compute-in-physics with a memristor dynamic system for combinatorial optimization](https://doi.org/10.1126/science.aec3435), *Science* (2026).
+- [Monolithic 3D integration for diamond NV quantum sensing](https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=26), *IEEE IEDM* (2026), selected as a [technical highlight](https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2026-Tipsheet-FINAL.pdf#page=5).
 - [Fault-free analog computing with imperfect hardware](https://doi.org/10.1038/s41928-026-01638-9), *Nature Electronics* (2026).
 - [Trustworthy tree-based machine learning with MoS2 flash-based analog content-addressable memory](https://doi.org/10.1038/s41467-026-72118-z), *Nature Communications* (2026).
 - [Hardware-adaptive associative memory on memristor crossbars](https://doi.org/10.1038/s41467-026-69958-0), *Nature Communications* (2026).
@@ -21,15 +23,7 @@ See [Publications](/publications.html) for the publication list and [News](/news
 <iframe class="slideshow-iframe" src="slides/home-pics.html"
 style="width:100%; height: 450px"  frameborder="0" scrolling="no" onload="resizeIframe(this)"></iframe>
 
-We are actively recruiting **Postdoctoral Fellows**, in particular for candidates with expertise in:
- * HfO2-based FeRAM, FeFET, and 2T1C/1T1C device, and BEOL-compatible integration / 3D stacking.
- * FPGA/PCB-based system building and experimental benchmarking of prototype chips;
- * Hardware-software codesign for Transformer/LLM algorithms.
-
-Interested candidates please send your CV to **Prof. Can Li** at [canl@hku.hk](mailto:canl@hku.hk).
-
-<!-- We have immediate openings for **postdoctoral fellows** and multiple **Ph.D. positions** starting Fall '26. If you’re interested in joining us, please email me at [canl@hku.hk](mailto:canl@hku.hk). -->
-
+We are always looking for outstanding **Ph.D. students and postdoctoral researchers**. Interested candidates are welcome to send their CV and research interests to **Prof. Can Li** at [canl@hku.hk](mailto:canl@hku.hk).
 
 <!-- Within the **C**hips for
 **A**ccelerating

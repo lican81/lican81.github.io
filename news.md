@@ -3,9 +3,13 @@ layout: default
 title: News
 ---
 
+- [Dec 2026]
+  - Our paper "[Compute-in-physics with a memristor dynamic system for combinatorial optimization](https://doi.org/10.1126/science.aec3435)" was published in *Science*. Congratulations to Mingrui, Keyi, and the team!
+  - *IEEE IEDM 2026* selected our paper on [monolithic 3D integration for diamond NV quantum sensing](https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=26) as a [technical highlight](https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2026-Tipsheet-FINAL.pdf#page=5). Congratulations to Zhiyuan and the team!
+  - Welcome to Chenxu Sheng, who has joined CANLab as a postdoctoral fellow!
+
 - [Sep 2026]
   - Chengrui Yu, Jingyun Bi, and Guanyu Lu joined CANLab as Ph.D. students. Welcome aboard!
-  - Our collaborative paper "[Memristive singular value decomposition](https://doi.org/10.1038/s41467-026-76272-2)" has been published in *Nature Communications*.
   - Our associative-memory research with Hewlett Packard Labs was featured in [Ta Kung Pao, Education Online (教育線上)](https://epaper.tkww.hk/a/202609/07/AP6a9dcd57e4b0911458c37ad8.html) and [Sing Tao Headline](https://www.stheadline.com/zh-hans/edu-insights/3612482/).
 
 - [Aug 2026]

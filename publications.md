@@ -15,6 +15,9 @@ Please refer to the [Google Scholar](https://scholar.google.com/citations?user=1
 
 
 ### Patents
+[US11,615,827](https://patents.google.com/patent/US11615827B2/en),
+[US12,063,052](https://patents.google.com/patent/US12063052B2/en),
+[US12,100,451](https://patents.google.com/patent/US12100451B2/en),
 <!-- WO 2023/078387,  -->
 [US11,804,859](https://patents.google.com/patent/US11804859B2/en),
 [US11,783,878](https://patents.google.com/patent/US11783878B2/en),
@@ -49,37 +52,47 @@ More filed patents pending...
 
 #### Journal Papers
 
-1. Zhicheng Xu, Jiawei Liu, Sitao Huang, Zefan Li, Shengbo Wang, Bo Wen, Ruibin Mao, Mingrui Jiang, Giacomo Pedretti, Jim Ignowski, Kaibin Huang, <em class="first">Can Li\*</em>, ["Fault-free analogue computing with imperfect hardware"](https://doi.org/10.1038/s41928-026-01638-9), <em class="journal">Nature Electronics</em>, 9, 811-824 (2026). Highlighted in [Croucher News](https://croucher.org.hk/en/news/making-the-most-of-imperfect-hardware), [Tech Xplore](https://techxplore.com/news/2026-07-method-fault-tolerant-analog-memory.html), [Semiconductor Engineering](https://semiengineering.com/fault-free-matrix-for-analog-hardware-the-univ-of-hong-kong-univ-of-oxford-hewlett-packard-labs/)
+1. Mingrui Jiang[^equal], Keyi Shan[^equal], Zhiyuan Du, Bofan Yang, Rui Qiu, Yunwei Tong, Chengping He, Zefan Li, Yu Xiao, Ruibin Mao, Peiyi He, Peng Lin\*, <em class="first">Can Li\*</em>, ["Compute-in-physics with a memristor dynamic system for combinatorial optimization"](https://doi.org/10.1126/science.aec3435), <em class="journal">Science</em>, 394, 1101–1109 (2026). [HKU ECE coverage](https://ece.hku.hk/hku-engineering-researchers-unveil-room-temperature-compute-in-physics-memristor-chip-in-science-for-ultrafast-energy-efficient-combinatorial-optimisation/).
 
-2. Guoyun Gao[^equal], Bo Wen[^equal], Ni Yang, Zhiyuan Du, Mingrui Jiang, Ruibin Mao, Rui Qiu, Yingnan Cao, Hongxia Xue, Deng Zou, Pak San Yip, Qihan Liu, Yi Wan, Dong-Keun Ki, Jinyao Tang, Paddy K. L. Chan, Hao Jiang, Han Wang, Lain-Jong Li\*, <em class="first">Can Li\*</em>, ["Sb-contacted MoS2 flash memory for analogue in-memory searches"](https://doi.org/10.1038/s41565-025-02089-7), <em class="journal">Nature Nanotechnology</em>, 21, 198-206 (2026). Highlighted in [Phys.org](https://phys.org/news/2026-01-atom-thin-content-memory-enables.html), [MIT Tech Review China](https://www.mittrchina.com/news/detail/16033), [HKU-ECE News](https://ece.hku.hk/20251217-2/)
+2. Xiaodong Wang[^equal], Yu Li[^equal], Hao Jiang\*, Shucheng Zhang, Guan Feng, Haoyu Lu, Xianzhe Chen, Xumeng Zhang, <em class="first">Can Li</em>, Yingfen Wei\*, Wenwu Li\*, Qi Liu\*, Ming Liu, ["Thermosensitive Elastic Depinning Kinetics in Ultrathin Ferroelectric Hf<sub>x</sub>Zr<sub>1−x</sub>O<sub>2</sub> Films for Self-Revoking Cryogenic Memory"](https://doi.org/10.1002/adfm.78487), <em class="journal">Advanced Functional Materials</em>, 36, e78487 (2026).
 
-3. Chengping He, Mingrui Jiang, Keyi Shan, Szu-Hao Yang, Zefan Li, Shengbo Wang, Giacomo Pedretti, Jim Ignowski, <em class="first">Can Li\*</em>, ["A hardware-adaptive learning algorithm for superlinear-capacity associative memory on memristor crossbars"](https://doi.org/10.1038/s41467-026-69958-0), <em class="journal">Nature Communications</em>, 17, 3096 (2026). Highlighted in [HKU ECE News](https://ece.hku.hk/20260513-5/) and [Ta Kung Pao, Education Online](https://epaper.tkww.hk/a/202609/07/AP6a9dcd57e4b0911458c37ad8.html).
+3. Zhicheng Xu, Jiawei Liu, Sitao Huang, Zefan Li, Shengbo Wang, Bo Wen, Ruibin Mao, Mingrui Jiang, Giacomo Pedretti, Jim Ignowski, Kaibin Huang, <em class="first">Can Li\*</em>, ["Fault-free analogue computing with imperfect hardware"](https://doi.org/10.1038/s41928-026-01638-9), <em class="journal">Nature Electronics</em>, 9, 811-824 (2026). Highlighted in [Croucher News](https://croucher.org.hk/en/news/making-the-most-of-imperfect-hardware), [Tech Xplore](https://techxplore.com/news/2026-07-method-fault-tolerant-analog-memory.html), [Semiconductor Engineering](https://semiengineering.com/fault-free-matrix-for-analog-hardware-the-univ-of-hong-kong-univ-of-oxford-hewlett-packard-labs/)
 
-4. Bo Wen[^equal], Guoyun Gao[^equal], Zhicheng Xu, Mingrui Jiang, Ruibin Mao, Xiaojuan Qi, Jiezhi Chen, Xunzhao Yin, X. Sharon Hu, <em class="first">Can Li\*</em>, ["Trustworthy tree-based machine learning by MoS2 flash-based analog content-addressable memory with inherent soft boundaries"](https://doi.org/10.1038/s41467-026-72118-z), <em class="journal">Nature Communications</em>, 17, 5684 (2026).
+4. Guoyun Gao[^equal], Bo Wen[^equal], Ni Yang, Zhiyuan Du, Mingrui Jiang, Ruibin Mao, Rui Qiu, Yingnan Cao, Hongxia Xue, Deng Zou, Pak San Yip, Qihan Liu, Yi Wan, Dong-Keun Ki, Jinyao Tang, Paddy K. L. Chan, Hao Jiang, Han Wang, Lain-Jong Li\*, <em class="first">Can Li\*</em>, ["Sb-contacted MoS2 flash memory for analogue in-memory searches"](https://doi.org/10.1038/s41565-025-02089-7), <em class="journal">Nature Nanotechnology</em>, 21, 198-206 (2026). Highlighted in [Phys.org](https://phys.org/news/2026-01-atom-thin-content-memory-enables.html), [MIT Tech Review China](https://www.mittrchina.com/news/detail/16033), [HKU-ECE News](https://ece.hku.hk/20251217-2/)
 
-5. Bufan Zhou, Haoxin Huang, Jiajia Zha\*, Xuyang Zheng, Tianyi Shang, Chunyang Zhong, Kekang Liu, <em class="first">Can Li\*</em>, Chaoliang Tan\*, ["A dual-gate phototransistor based on van der Waals heterostructure for short-wave infrared photodetection"](https://doi.org/10.1063/5.0349514), <em class="journal">Applied Physics Letters</em>, 129, 093303 (2026).
+5. Chengping He, Mingrui Jiang, Keyi Shan, Szu-Hao Yang, Zefan Li, Shengbo Wang, Giacomo Pedretti, Jim Ignowski, <em class="first">Can Li\*</em>, ["A hardware-adaptive learning algorithm for superlinear-capacity associative memory on memristor crossbars"](https://doi.org/10.1038/s41467-026-69958-0), <em class="journal">Nature Communications</em>, 17, 3096 (2026). Highlighted in [HKU ECE News](https://ece.hku.hk/20260513-5/) and [Ta Kung Pao, Education Online](https://epaper.tkww.hk/a/202609/07/AP6a9dcd57e4b0911458c37ad8.html).
 
-6. Yaxin Huang[^equal], Zhiyuan Du[^equal], Changjin Wu, Binglin Zeng, Yingnan Cao, Mingliang Li, Liren Zhang, Qingxin Guo, Chao Huang, <em class="first">Can Li\*</em>, Jinyao Tang\*, ["Optoelectronic Nanofluidic Neural Networks for Ionic Computing"](https://doi.org/10.1002/adma.74080), <em class="journal">Advanced Materials</em>, 38, e74080 (2026).
+6. Bo Wen[^equal], Guoyun Gao[^equal], Zhicheng Xu, Mingrui Jiang, Ruibin Mao, Xiaojuan Qi, Jiezhi Chen, Xunzhao Yin, X. Sharon Hu, <em class="first">Can Li\*</em>, ["Trustworthy tree-based machine learning by MoS2 flash-based analog content-addressable memory with inherent soft boundaries"](https://doi.org/10.1038/s41467-026-72118-z), <em class="journal">Nature Communications</em>, 17, 5684 (2026).
 
-7. Mingrui Jiang, Guoyun Gao, <em class="first">Can Li\*</em>, ["Unlocking extreme-environment memory operation with 2D material-enabled interfacial engineered memristors"](https://doi.org/10.1088/2631-7990/ae88d2), <em class="journal">International Journal of Extreme Manufacturing</em>, 8, 061501 (2026).
+7. Bufan Zhou, Haoxin Huang, Jiajia Zha\*, Xuyang Zheng, Tianyi Shang, Chunyang Zhong, Kekang Liu, <em class="first">Can Li\*</em>, Chaoliang Tan\*, ["A dual-gate phototransistor based on van der Waals heterostructure for short-wave infrared photodetection"](https://doi.org/10.1063/5.0349514), <em class="journal">Applied Physics Letters</em>, 129, 093303 (2026).
 
-8. Jingcheng Zhang, Lei Chen, Jinlin Sun, Shumin Li, Yekai Zhou, Zhenqin Wu, <em class="first">Can Li</em>, Zhenxian Zheng, Ruibang Luo, ["Gungnir codec enabling high error-tolerance and low-redundancy DNA storage through substantial computing power"](https://doi.org/10.1038/s41467-026-71485-x), <em class="journal">Nature Communications</em>, 17, 4828 (2026).
+8. Yaxin Huang[^equal], Zhiyuan Du[^equal], Changjin Wu, Binglin Zeng, Yingnan Cao, Mingliang Li, Liren Zhang, Qingxin Guo, Chao Huang, <em class="first">Can Li\*</em>, Jinyao Tang\*, ["Optoelectronic Nanofluidic Neural Networks for Ionic Computing"](https://doi.org/10.1002/adma.74080), <em class="journal">Advanced Materials</em>, 38, e74080 (2026).
 
-9. Chenchen Ding[^equal], Zhengwu Liu[^equal], Yibei Zhang, <em class="first">Can Li</em>, Jianshi Tang, Bin Gao, Hao Yu, Huaqiang Wu, Ngai Wong\*, ["Memristive singular value decomposition"](https://doi.org/10.1038/s41467-026-76272-2), <em class="journal">Nature Communications</em>, 17, 8006 (2026).
+9. Mingrui Jiang, Guoyun Gao, <em class="first">Can Li\*</em>, ["Unlocking extreme-environment memory operation with 2D material-enabled interfacial engineered memristors"](https://doi.org/10.1088/2631-7990/ae88d2), <em class="journal">International Journal of Extreme Manufacturing</em>, 8, 061501 (2026).
 
-10. Xuyang Zheng[^equal], Yuxi Chen[^equal], Jiajia Zha[^equal], Haoxin Huang, Ning Lin, Kekang Liu, Chunyang Zhong, Tianyi Shang, Bufan Zhou, Zhongrui Wang\*, <em class="first">Can Li\*</em>, Chaoliang Tan\*, ["An infrared-sensing memory device based on Se0.3Te0.7/CuInP2S6 vdW heterostructure for convolutional neural network computing"](https://doi.org/10.1088/2634-4386/ae9be5), <em class="journal">Neuromorphic Computing and Engineering</em>, (2026).
+10. Jingcheng Zhang, Lei Chen, Jinlin Sun, Shumin Li, Yekai Zhou, Zhenqin Wu, <em class="first">Can Li</em>, Zhenxian Zheng, Ruibang Luo, ["Gungnir codec enabling high error-tolerance and low-redundancy DNA storage through substantial computing power"](https://doi.org/10.1038/s41467-026-71485-x), <em class="journal">Nature Communications</em>, 17, 4828 (2026).
 
-11. Yi Ji, Tianhao Zhao, Yuxuan Liu, Zhiyuan Du, John G. Labram, <em class="first">Can Li</em>, Tianshuo Zhao, ["PbS quantum dot retinomorphic sensors for event-based shortwave infrared imagers"](https://doi.org/10.1016/j.device.2026.101111), <em class="journal">Device</em>, 4, 101111 (2026).
+11. Chenchen Ding[^equal], Zhengwu Liu[^equal], Yibei Zhang, <em class="first">Can Li</em>, Jianshi Tang, Bin Gao, Hao Yu, Huaqiang Wu, Ngai Wong\*, ["Memristive singular value decomposition"](https://doi.org/10.1038/s41467-026-76272-2), <em class="journal">Nature Communications</em>, 17, 8006 (2026).
 
-12. Shuang Wang, Zhiyuan Li, Mengjiao Pei, …, <em class="first">Can Li</em>, …, Yang Chai, ["Technology Roadmap of Bioinspired Computing Hardware"](https://doi.org/10.1021/acsnano.5c17087), <em class="journal">ACS Nano</em>, 20(10), 8102–8163 (2026).
+12. Xuyang Zheng[^equal], Yuxi Chen[^equal], Jiajia Zha[^equal], Haoxin Huang, Ning Lin, Kekang Liu, Chunyang Zhong, Tianyi Shang, Bufan Zhou, Zhongrui Wang\*, <em class="first">Can Li\*</em>, Chaoliang Tan\*, ["An infrared-sensing memory device based on Se0.3Te0.7/CuInP2S6 vdW heterostructure for convolutional neural network computing"](https://doi.org/10.1088/2634-4386/ae9be5), <em class="journal">Neuromorphic Computing and Engineering</em>, (2026).
 
-13. Liu Liu, Mohammad Mehdi Sharifi, Kunshi Wang, Ruibin Mao, Kai Ni, <em class="first">Can Li</em>, Xunzhao Yin, Michael Niemier, Xiaobo Sharon Hu, ["EvaCAM: A Circuit-Level Evaluation Tool for General Content Addressable Memories"](https://doi.org/10.1109/tcad.2025.3605857), <em class="journal">IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems</em>, 45, 1663-1676 (2026).
+13. Yi Ji, Tianhao Zhao, Yuxuan Liu, Zhiyuan Du, John G. Labram, <em class="first">Can Li</em>, Tianshuo Zhao, ["PbS quantum dot retinomorphic sensors for event-based shortwave infrared imagers"](https://doi.org/10.1016/j.device.2026.101111), <em class="journal">Device</em>, 4, 101111 (2026).
 
-14. Song Wang, Zhu Wang, <em class="first">Can Li</em>, Hayden Kwok-Hay So, ["WireLightning: Harnessing Capacitances for In-Transit Massively Parallel Matrix Multiplication"](https://doi.org/10.1109/tcsi.2025.3603908), <em class="journal">IEEE Transactions on Circuits and Systems I: Regular Papers</em>, 73, 1147–1160 (2026).
+14. Shuang Wang, Zhiyuan Li, Mengjiao Pei, …, <em class="first">Can Li</em>, …, Yang Chai, ["Technology Roadmap of Bioinspired Computing Hardware"](https://doi.org/10.1021/acsnano.5c17087), <em class="journal">ACS Nano</em>, 20(10), 8102–8163 (2026).
+
+15. Liu Liu, Mohammad Mehdi Sharifi, Kunshi Wang, Ruibin Mao, Kai Ni, <em class="first">Can Li</em>, Xunzhao Yin, Michael Niemier, Xiaobo Sharon Hu, ["EvaCAM: A Circuit-Level Evaluation Tool for General Content Addressable Memories"](https://doi.org/10.1109/tcad.2025.3605857), <em class="journal">IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems</em>, 45, 1663-1676 (2026).
+
+16. Song Wang, Zhu Wang, <em class="first">Can Li</em>, Hayden Kwok-Hay So, ["WireLightning: Harnessing Capacitances for In-Transit Massively Parallel Matrix Multiplication"](https://doi.org/10.1109/tcsi.2025.3603908), <em class="journal">IEEE Transactions on Circuits and Systems I: Regular Papers</em>, 73, 1147–1160 (2026).
 
 #### Conferences
 
-1. Liu Liu, Tomas Sousa Pereira, Mohammad Mehdi Sharifi, Pengyu Ren, Bo Wen, <em class="first">Can Li</em>, Kai Ni, Michael Niemier, X. Sharon Hu, ["Enhancing Robustness of Content-Addressable Memories for In-Memory Search"](https://doi.org/10.1109/vts69484.2026.11563370), IEEE <em class="journal">VLSI Test Symposium (VTS)</em>, 1-5 (2026).
+1. Zhiyuan Du, Madhav Gupta, Ruibin Mao, Feng Xu, Bofan Yang, Haozheng Wan, Zemeng Lin, Jizong Jiang, Rongchen Qin, Wendi Li, Dong-Keun Ki, Ngai Wong, Zhiqin Chu\*, <em class="first">Can Li\*</em>, ["Monolithic 3D Integration of Optical Filter, Phototransistor and RRAM for In-/Near-Sensor Computing in Diamond NV Quantum Sensing"](https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=26), <em class="journal">IEEE International Electron Devices Meeting (IEDM)</em>, paper 4-6 (2026).
+
+2. Jiajun Gao, Chengping He, Haozheng Wan, Zhanzhi Liu, Mingrui Jiang, <em class="first">Can Li\*</em>, ["METRIC: An MDS-Analog ECC with Minimum Two-Column Redundancy for Fault-Tolerant, Layer-Aware IMC Architecture"](https://doi.org/10.1145/3770743.3804322), <em class="journal">Design Automation Conference (DAC)</em>, 1–7 (2026).
+
+3. Bo Wen, Zhicheng Xu, Pengyu Ren, Guoyun Gao, X. Sharon Hu, <em class="first">Can Li\*</em>, ["SDM: A Variation-Tolerant Soft Decision Machine with In-Memory Sigmoid Computation"](https://doi.org/10.1145/3770743.3804134), <em class="journal">Design Automation Conference (DAC)</em>, 1–7 (2026).
+
+4. Liu Liu, Tomas Sousa Pereira, Mohammad Mehdi Sharifi, Pengyu Ren, Bo Wen, <em class="first">Can Li</em>, Kai Ni, Michael Niemier, X. Sharon Hu, ["Enhancing Robustness of Content-Addressable Memories for In-Memory Search"](https://doi.org/10.1109/vts69484.2026.11563370), IEEE <em class="journal">VLSI Test Symposium (VTS)</em>, 1-5 (2026).
 
 ### 2025
 #### Journal Papers
@@ -98,11 +111,13 @@ More filed patents pending...
 
 7. BF Yang, C Zhang, ZH Zhang, D Wang, ZX Wu, YW Tong, PT Lai, <em class="first">C Li</em>, XD Huang, [An InGaZnO Synaptic Transistor Using Titanium-Oxide Traps at Back Channel for Neuromorphic Computing](https://ieeexplore.ieee.org/document/10969625), <em class="journal">IEEE Transactions on Electron Devices</em>, (2025)
 
-10. Chao Li, Xuchu Huang, Zhicheng Xu, Bo Wen, Ruibin Mao, Min Zhou, Thomas Kampfe, Kai Ni, <em class="first">Can Li</em>, Xunzhao Yin, Cheng Zhuo, High-Performance In-Memory Bayesian Inference with Multi-Bit Ferroelectric FET, <em class="journal">IEEE Transactions on Computers</em>, (2025)
+8. Chao Li, Xuchu Huang, Zhicheng Xu, Bo Wen, Ruibin Mao, Min Zhou, Thomas Kampfe, Kai Ni, <em class="first">Can Li</em>, Xunzhao Yin, Cheng Zhuo, High-Performance In-Memory Bayesian Inference with Multi-Bit Ferroelectric FET, <em class="journal">IEEE Transactions on Computers</em>, (2025)
 
-11. Guobin Zhang, Zhen Wang, Qi Luo, Bin Yu, <em class="first">Can Li</em>, Qing Wan, Yishu Zhang, Exploiting Quasi-Volatility in Silver-Doped RRAMs for Physical Unclonable Functions Toward Robust Security Primitives, <em class="journal">IEEE Transactions on Electron Devices</em>, (2025)
+9. Guobin Zhang, Zhen Wang, Qi Luo, Bin Yu, <em class="first">Can Li</em>, Qing Wan, Yishu Zhang, Exploiting Quasi-Volatility in Silver-Doped RRAMs for Physical Unclonable Functions Toward Robust Security Primitives, <em class="journal">IEEE Transactions on Electron Devices</em>, (2025)
 
-12. <em class="first">Can Li</em>, Jason K. Eshraghian, Giacomo Pedretti, [Focus issue on open neuromorphic simulations](https://iopscience.iop.org/article/10.1088/2634-4386/ae11d1/meta), <em class="journal">Neuromorphic Computing and Engineering</em>, 5, 040201 (2025) (Editorial)
+10. <em class="first">Can Li</em>, Jason K. Eshraghian, Giacomo Pedretti, [Focus issue on open neuromorphic simulations](https://iopscience.iop.org/article/10.1088/2634-4386/ae11d1/meta), <em class="journal">Neuromorphic Computing and Engineering</em>, 5, 040201 (2025) (Editorial)
+
+11. Qinan Liu[^equal], Yu Li[^equal], Liwei Liu, Hao Jiang\*, Haozhe Zhu, Zexing Chen, Yang Yang, Mengwei Si, <em class="first">Can Li</em>, Peng Lin, Yingfen Wei\*, Qi Liu\*, ["High-density, nonvolatile SRAM using monolithic 3D integration of InGaZnO thin-film transistors and Hf0.5Zr0.5O2-based ferroelectric capacitors"](https://doi.org/10.1016/j.device.2025.100833), <em class="journal">Device</em>, 3, 100833 (2025).
 
 #### Conferences
 
@@ -110,7 +125,7 @@ More filed patents pending...
 
 2. Salim Ullah, Siva Satyendra Sahoo, <em class="first">Can Li</em>, Chao Li, Liu Liu, Tomas Sousa Pereira, Bo Wen, Xunzhao Yin, Armin Darjani, Nima Kavand, Chakravarthy Bodla, Rupa Yashaswi Panduga, Aniruddh Holemadlu, Johannes Maly, Jonathan F&ouml;rste, Samarth Vadia, Xiaobo Sharon Hu, Akash Kumar, [Circuit and Architecture Design with Emerging Computing Paradigms](https://ieeexplore.ieee.org/abstract/document/11240725/), <em class="journal">2025 IEEE/ACM International Conference on Computer-Aided Design (ICCAD)</em>, 1-9 (2025)
 
-
+3. Guoyun Gao, Bo Wen, Ni Yang, Zhiyuan Du, Mingrui Jiang, Ruibin Mao, Yingnan Cao, Hongxia Xue, Pak San Yip, Qihan Liu, Dong-Keun Ki, Jinyao Tang, Paddy K. L. Chan, Hao Jiang, Han Wang, Lain-Jong Li, <em class="first">Can Li\*</em>, ["Enabling Highly-Efficient, Low-Latency Analog CAM Operations with Optimized MoS2 Flash Memory Devices"](https://doi.org/10.1109/edtm61175.2025.11041521), <em class="journal">Electron Devices Technology & Manufacturing Conference (EDTM)</em>, 1-3 (2025).
 
 ### 2024
 #### Journal Papers

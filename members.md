@@ -43,6 +43,13 @@ title: Members
     B.S. Huazhong University of Science and Technology
 </div>
 
+<div class="profile_div">
+    <img src="/assets/pics/profile-placeholder.svg" class="profile_pic" alt="" width="160" height="160">
+    Chenxu Sheng<br/>
+    Postdoctoral Fellow<br/>
+    Ph.D. Fudan University
+</div>
+
 
 
 <div class="profile_div">
@@ -72,12 +79,6 @@ title: Members
 </div>
 
 
-
-<div class="profile_div">
-    <img src="/assets/pics/Muyuan_Peng.jpg" class="profile_pic">
-    Muyuan Peng, <br/>Ph.D. Student<br/>
-    B.S. University of Science and Technology of China <br/>
-</div>
 
 <div class="profile_div">
     <img src="/assets/pics/Chengping_He.png" class="profile_pic">
@@ -191,18 +192,24 @@ title: Members
 
 </div>
 
-#### Former Members
+#### Group Alumni
 
-- **Bo Wen** Ph.D. Student (2021-2026)
+##### Ph.D. Graduates
+
+- **Bo Wen** (Defense: 2 September 2026)
   - Now at Witmem, Shanghai
-- **Zhu Wang** Ph.D. Student (2021-2026)
+- **Zhu Wang** (Defense: 29 September 2026)
   - Now at ACCESS Center, Hong Kong
-- **Szu Hao Yang** Research Assistant (2023-2024)
-  - Now a system validation engineer at Micron, Taiwan
-- **Md Iftekharul Alam** Postdoctoral Fellow (2021-2022)
-  - Now a researcher at Hiroshima University, Japan
-- **Yahui Zhao** Research Assistant (2020-2021)
 
+##### Other Alumni
+
+- **Muyuan Peng** M.Phil. Graduate (Defense: 4 September 2026)
+  - Now a Ph.D. student at the University of Science and Technology of China (USTC)
+- **Szu Hao Yang** Research Assistant
+  - Now a system validation engineer at Micron, Taiwan
+- **Md Iftekharul Alam** Postdoctoral Fellow
+  - Now a researcher at Hiroshima University, Japan
+- **Yahui Zhao** Research Assistant
 
 {% comment %}
 <div class="profile_div">

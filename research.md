@@ -7,7 +7,7 @@ title: Research
 
 The goal of our research is to explore and build the next-generation hardware based on post-CMOS emerging devices, e.g. memristors. From top-down, we examine the existing algorithms (like Transformers) and determine the most crucial task to accelerate with our hardware. Examples include but not limited to matrix multiplication in A.I./machine learning tasks. In the meanwhile, we optimize and characterize the device performance, including their nonlinear dynamics, and build novel circuit/architecture/algorithm from bottom up.
 
-The followings are example topics. If you are interested in joining us (as research postgraduate (e.g. Ph.D., MPhil.,) students, research assistant, postdoc) and would like to know about ongoing topics, please feel free to contact me at [canl@hku.hk](mailto:canl@hku.hk).
+The following are example research topics. We are always looking for outstanding Ph.D. students and postdoctoral researchers. If you are interested in joining us and would like to learn about ongoing projects, please contact Prof. Can Li at [canl@hku.hk](mailto:canl@hku.hk).
 
 ### 1. CMOS compatible novel devices and their integration/nanofabrication
 
