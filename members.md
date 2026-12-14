@@ -44,7 +44,7 @@ title: Members
 </div>
 
 <div class="profile_div">
-    <img src="/assets/pics/profile-placeholder.svg" class="profile_pic" alt="" width="160" height="160">
+    <img src="/assets/pics/Chenxu_Sheng.jpg" class="profile_pic" alt="" width="160" height="160">
     Chenxu Sheng<br/>
     Postdoctoral Fellow<br/>
     Ph.D. Fudan University
